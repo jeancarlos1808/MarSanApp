@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Actualizar Tareas del Cliente"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tareas Pendientes:"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etPendientes"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+        android:inputType="number"
+        android:maxLines="1"
+        android:minHeight="48dp"
+        android:padding="12dp"
+        android:hint="Ej: 5"
+        android:background="@drawable/edittext_border" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tareas Completadas:"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etCompletadas"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+        android:inputType="number"
+        android:maxLines="1"
+        android:minHeight="48dp"
+        android:padding="12dp"
+        android:hint="Ej: 10"
+        android:background="@drawable/edittext_border" />
+
+    </LinearLayout>
+
+</LinearLayout>
